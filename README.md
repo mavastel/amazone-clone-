@@ -7,6 +7,14 @@ Basit, hızlı ve kullanıcı odaklı tasarımıyla e-ticaret temel yapısını 
 
 <hr>
 
+<h2>🌐 Demo</h2>
+
+<p align="center">
+  <img src="./assets/amazon-web.gif" alt="Website View" width="900">
+</p>
+
+<hr>
+
 <h2>🌟 Özellikler</h2>
 
 <ul>
