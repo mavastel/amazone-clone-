@@ -36,13 +36,6 @@ Basit, hızlı ve kullanıcı odaklı tasarımıyla e-ticaret temel yapısını 
 
 <hr>
 
-<h2>🎥 Demo / Önizleme</h2>
-
-![Demo](./demo.gif)
-
-
-<hr>
-
 <h2>🚀 Çalıştırma</h2>
 
 <p>
